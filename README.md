@@ -1,5 +1,25 @@
 # Soul Arkana
 
+A personal self-reflection and entertainment app exploring guided questions, Tarot and numerology content, personal reports and saved results.
+
+**Status:** pre-release. Public production launch is still in preparation; deployment, privacy and operational release checks remain.
+
+## My contribution
+
+My role is product owner: defining feature priorities, reviewing user journeys and interface behaviour, and refining product copy and presentation through iterative feedback.
+
+## Review the project
+
+- [User flow](docs/user-flow.md) — the intended journey through the product.
+- [Screen catalogue](docs/screen-catalog.md) — the scope and purpose of the screens.
+- [Release readiness](docs/release-readiness.md) — remaining work before a public launch.
+- [Frontend](frontend/) and [backend](backend/) — implementation folders.
+
+The app is intended for reflection and entertainment. Its interpretations are not medical or psychological diagnoses, scientific personality measurements or predictions.
+
+<details>
+<summary>Project documentation and local setup in Russian</summary>
+
 ## Название продукта
 
 **Soul Arkana** — пространство для саморефлексии через Таро, нумерологию, личный портрет и сохранённый путь. **The answers are already within.**
@@ -79,3 +99,5 @@ python3 -m venv .venv
 .venv/bin/ruff check .
 .venv/bin/ruff format --check .
 ```
+
+</details>

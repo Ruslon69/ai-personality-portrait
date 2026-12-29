@@ -2,11 +2,15 @@
 
 A personal self-reflection and entertainment app exploring guided questions, Tarot and numerology content, personal reports and saved results.
 
-**Status:** pre-release. Public production launch is still in preparation; deployment, privacy and operational release checks remain.
+**Development is on hold.** I’ve decided to pause Soul Arkana at the pre-release stage. I’m keeping this repository public so you can explore the app and the decisions behind it.
 
-## My contribution
+## My work as product owner
 
-My role is product owner: defining feature priorities, reviewing user journeys and interface behaviour, and refining product copy and presentation through iterative feedback.
+I took Soul Arkana from an idea to a working app in four languages. I set the priorities, reviewed each iteration, and shaped the visual design and the voice of the product.
+
+I’m especially proud of what happens on a second visit. Someone might start with a few questions, an optional voice recording, or a Tarot spread. Weeks later, they can reopen a saved portrait or reading and see what stands out to them now. That possibility guided my decisions about navigation, history, and how much information to show at once.
+
+I also worked on the tone of the results. Across English, Russian, Ukrainian, and Spanish, I wanted each interpretation to leave people room to draw their own conclusions.
 
 ## Review the project
 
@@ -32,7 +36,15 @@ The app is intended for reflection and entertainment. Its interpretations are no
 
 ## Текущий статус
 
-**Release candidate preparation.** Основные пользовательские модули реализованы; перед публичным production-запуском остаются обязательные deployment, privacy/legal и operational release gates.
+**Я решил поставить разработку Soul Arkana на паузу до публичного запуска.** Оставляю репозиторий открытым, чтобы здесь можно было посмотреть, как устроено приложение и какие решения я принимал по ходу работы. Перед выпуском ещё предстоит проверить развёртывание, соблюдение требований к приватности и готовность сервиса к эксплуатации.
+
+## Мой вклад в проект
+
+Как владелец продукта я довёл Soul Arkana от идеи до работающего приложения на четырёх языках. Я определял, какие функции делать в первую очередь, проверял каждую новую версию и дорабатывал интерфейс и тексты.
+
+Особенно горжусь тем, что к результатам можно вернуться. В первый раз человек может ответить на несколько вопросов, по желанию записать голос или сделать расклад Таро. Спустя несколько недель он может открыть сохранённый портрет или расклад и заметить в нём что-то новое. Поэтому я уделил столько внимания навигации, истории и тому, сколько информации показывать на одном экране.
+
+Отдельно я работал над тем, как звучат интерпретации. Мне было важно, чтобы на русском, английском, украинском и испанском языках они оставляли человеку пространство для собственных выводов.
 
 ## Основные документы
 
